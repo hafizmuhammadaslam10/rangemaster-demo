@@ -4,7 +4,7 @@ A poker range visualization tool that displays a canvas-based grid representing 
 
 ## Demo / Screenshot
 
-> **Note:** Add a screenshot or live demo link here once available.
+![RangeMaster Demo Screenshot](https://raw.githubusercontent.com/hafizmuhammadaslam10/upload-public-assets/master/rangemaster-demo/s2.jpg)
 
 ## Features
 
